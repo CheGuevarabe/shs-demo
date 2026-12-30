@@ -1,0 +1,5 @@
+Polices : Anybody et Archivo, licence SIL Open Font License 1.1 (fonts.google.com).
+Moteur 3D : three.js r170, licence MIT (threejs.org), converti en script classique.
+Photos : shs-be.com.
+Dessins : brevet US 10,758,961 B2 et demande US 2018/0207700 A1.
+Illustrations d’ambiance (precision.jpg et geste.jpg) : générées avec OpenAI pour cette maquette.
